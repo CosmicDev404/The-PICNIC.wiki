@@ -1,4 +1,4 @@
-**Devlog #1 — The Picnic 🎃🌲**
+# **Devlog #1 — The Picnic 🎃🌲**
 
 Published: Sept 2025
 
@@ -8,7 +8,7 @@ After exams, you set out with your family for a relaxing picnic. But when you wa
 
 👉  _Play here:[The Picnic](https://the-picnic.netlify.app/?utm_source=chatgpt.com)_
 
-Current Features:
+## Current Features:
 
 -Branching story with multiple endings 
 
@@ -16,7 +16,7 @@ Current Features:
 
 -Animated story cards with hover effects
 
-**Next Plans:**
+## **Next Plans:**
 
 -Add more endings and choices
 
