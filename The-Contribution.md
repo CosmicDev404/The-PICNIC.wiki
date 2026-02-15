@@ -1,4 +1,5 @@
 # DEVLOG — THE PICNIC Becomes Open Source ✨
+Published: 15th of February, 2026
 
 ## A Small Project, A Bigger Idea
 
